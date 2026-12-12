@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Position Property</title>
+    <style>
+       img{
+        width: 300px;
+        height: 300px;
+       }
+       .image1{
+        position: static;
+       }
+       .image2{
+        position: relative;
+       }
+       .image3{
+        position: fixed;
+        top: 100px;
+       }
+       .image4{
+        position: sticky;
+        top: 100px;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="img1.jpg" alt="poster1" class="image1">
+        <img src="img2.jpg" alt="poster2" class="image2">
+        <img src="img3.jpg" alt="poster3" class="image3">
+        <img src="img4.png" alt="poster4" class="image4">
+    </div>
+</body>
+</html>

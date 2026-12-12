@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <style>
+        h1{
+            background-color: aquamarine;
+            border-style: double;
+            border-width: 5px;
+            border-radius: 7px;
+            border-color: blue;
+            width: 600px;
+            height: 100px;
+            padding: 20px;
+            margin: 10px;
+        }
+        span{
+            background-color: yellow;
+            border-style: solid;
+            border-width: 5px;
+            width: 600px;
+            height: 400px;
+        }
+        #newspan{
+            background-color: rgb(0, 255, 179);
+            border-style: solid;
+            border-width: 5px;
+            display: inline-block; /* Allows width and height while staying inline */
+            width: 600px;
+            height: 200px;
+        }
+        #newPara{
+            background-color: lightblue;
+            border-style: dotted;
+            border-width: 5px;
+            width: 600px;
+            height: 200px;
+            padding-top: 40px;
+            height: 200px;
+
+        }
+
+        #firstPara{
+            background-color: tomato;
+            border-style: groove;
+            border-width: 20px;
+            border-bottom-right-radius: 20px;
+            width: 600px;
+            height: 200px;
+        }
+        #secondPara{
+            background-color: rgb(145, 104, 104);
+            border-style: ridge;
+            border-width: 10px;
+            border-top-left-radius: 10px;
+            width: 600px;
+            height: 200px;
+        }
+        #thirdPara{
+            background-color: #ac74d3;
+            border-style: inset;
+            border-width: 15px;
+            border-top-right-radius: 15px;
+            border-color: purple;
+            width: 600px;
+            height: 200px;
+            padding-left: 10%;
+        }
+        #fourthPara{
+            background-color: hsl(180, 100%, 85%);
+            border-style: solid;
+            border-width: 5px;
+            border-color: green;
+            width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Box Model</h1>
+
+    <span>style properties do not work on a span tag is that it is an inline element by default In CSS</span>
+
+    <p id="newPara">inline elements do not support layout-altering properties the same way block-level elements (like div or p) do. 
+    The specific CSS rules that fail on a default span tag, along with the fixes, 
+    include: 1. width and height are ignored Because inline elements flow naturally with the text, the browser ignores explicit width and height constraints.
+    The Fix: Change the element's display behavior to inline-block or block.</p>
+
+    <span id="newspan">style properties do not work on a span tag is that it is an inline element by default In CSS
+    The Fix: Change the element's display behavior to inline-block or block.</span>
+
+    <p id="firstPara">Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+    Provident, ipsam qui neque at eligendi quos fuga libero tempora obcaecati eius modi officia tempore est voluptates!</p>
+
+    <p id="secondPara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque suscipit aspernatur eos debitis ratione corporis ea enim, 
+    repellat cum, voluptas nesciunt doloribus temporibus voluptatibus sint dicta quidem. Unde, accusamus soluta. 
+    Reiciendis eligendi iste quis, eveniet sed dolorem, ab tenetur in repellat distinctio minima ratione, iure suscipit eius libero rerum nemo.</p>
+
+    <p id="thirdPara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni dolore mollitia, autem laborum cum fugit facere ad amet iste quasi hic repudiandae! 
+    At est maiores praesentium, soluta voluptatibus illum quaerat quas quibusdam ad, reiciendis dolorem accusamus optio! Fugiat molestiae quo delectus cupiditate 
+    tempore iste, tenetur dolor maiores ipsa pariatur. Repellat adipisci dolorem mollitia beatae temporibus, tempora in, necessitatibus rerum exercitationem facere nam 
+    soluta ad laborum eveniet. Asperiores, quam? Dolorum porro minus commodi officiis ipsa at maiores harum tempora amet itaque!</p>
+
+    <p id="fourthPara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magni dolore mollitia, autem laborum cum fugit facere ad amet iste quasi hic repudiandae! 
+    At est maiores praesentium, soluta voluptatibus illum quaerat quas quibusdam ad, reiciendis dolorem accusamus optio! Fugiat molestiae quo delectus cupiditate 
+    tempore iste, tenetur dolor maiores ipsa pariatur. Repellat adipisci dolorem mollitia beatae temporibus, tempora in, necessitatibus rerum exercitationem facere nam 
+    soluta ad laborum eveniet. Asperiores, quam? Dolorum porro minus commodi officiis ipsa at maiores harum tempora amet itaque!</p>
+
+</body>
+</html>

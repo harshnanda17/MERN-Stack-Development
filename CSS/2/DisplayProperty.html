@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property</title>
+    <style>
+        div{
+            border:1px solid #db1b1b;
+            width:300px;
+            height:300px;
+            margin:25px;
+            padding:50px;
+        }
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        .box {
+            width: 200px;
+            height: 300px;
+            border:1px solid black;
+            background-color: lightcoral;
+            padding:100px;
+            /* display: block; Change this value to see different display behaviors */
+            /* margin: 10px; */
+        }
+
+        span {
+            /* display: inline-block; Change this value to see different display behaviors */
+            width: 400px;
+            height: 200px; 
+            border: 2px solid green;
+            background-color: lightblue;
+            margin: 10px;
+            padding: 15px;
+            display: block;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Display Property</h1>
+    <p>The display property specifies the display behavior (the type of rendering box) of an element. It is a shorthand property for the display type of an element, which can be block, inline, inline-block, flex, grid, none, and more.</p>
+    <p>Here are some common values for the display property:</p>
+    <ul>
+        <li><strong>block:</strong> Displays the element as a block-level element.</li>
+        <li><strong>inline:</strong> Displays the element as an inline-level element.</li>
+        <li><strong>inline-block:</strong> Displays the element as an inline-level block container.</li>
+        <li><strong>flex:</strong> Displays the element as a flex container.</li>
+        <li><strong>grid:</strong> Displays the element as a grid container.</li>
+        <li><strong>none:</strong> Hides the element and removes it from the document flow.</li>
+    </ul>
+
+    <div>welcome to the world</div>
+    <div>welcome to the world2</div>
+
+    <div class="box">This is box</div>
+
+    <span>this is first span</span>
+    <span>this is second span</span>
+</body>
+</html>

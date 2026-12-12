@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Experimentation using Emmet</h1>
+    <p>image tag inside the paragraph tag  using (p>img) this emmet</p>
+    <p>         <!-- p>img  this emmet tag use as shortcut -->
+        <img src="image.jpg" alt="Description of image">
+    </p>
+
+    <p>paragraph inside the paragraph we use (p>p>p)</p>
+    <p>
+        <p>
+            <p> this is para tag inside para tag</p>
+        </p>
+    </p>
+
+    <p>heading tag inside para tag we use (p>h1>) emmet</p>
+    <p>
+        <h1> this is heading tag inside para tag</h1>
+    </p>
+
+    <p>when we use (>) this it's work as parents childs node and if we use (+) this work as sibling</p>
+    <p>we use (p+p)</p>
+    <p>and we got another</p>
+
+    <article>this is article with section using (article+section) </article>
+    <section>this is section with article</section>
+
+    <p>this is paragraph with text using (p{text} emmet)</p>
+    <p>now i use (p>lorem) then Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+
+    <p>create id in paragraph using (p#para1) emmet</p>
+    <p id="para1">This is a paragraph with an ID.</p>
+    <section id="roy">This is a section with an ID.</section>
+
+    <p>created class using (p.classname) emmet</p>
+    <p class="my-classl">This is a paragraph with a class.</p>
+    <p> multiplus classes using (p.class1.class2) emmet</p>
+    <p class="dog cat bat">This is a paragraph with multiple classes.</p>
+
+    <p>all emmet in one (p>p*3>h1+article#section.class)</p>
+    <p> para inside para
+        <p>
+            <h1>3 times heading inside p>p</h1>
+            <article id="section" class="class"> article inside sibling with heading using (+)</article>
+        </p>
+        <p>
+            <h1>again</h1>
+            <article id="section" class="class"> same article</article>
+        </p>
+        <p>
+            <h1>now again</h1>
+            <article id="section" class="class">now same article</article>
+        </p>
+    </p>
+    <div>this is div tag used as container or wrapper </div>
+    <div><p>
+            <h2>This is a heading inside a paragraph inside a div</h2>
+        </p>
+    </div>
+
+    <div class="container">
+        <section>
+            <ul>
+                <li> div container</li>
+            </ul>
+        </section>
+    </div>
+
+    <div class="wrapper">
+        <header> this is header tag
+            <main> this is main tag
+                <footer> this is footer</footer>
+            </main>
+        </header>
+    </div>
+
+    <div> div tag is a block element and contain whole screen width</div>
+    <div style="background-color: green;">It's contain whole screen width we see when change bg color and block element show on next line</div>
+
+    <span>span tag is inline element and contain only text width</span>
+    <span style="background-color: yellow;">after change background and inline element show on same line </span>
+
+    <p style="background: aqua;"> paragraph is also block element</p>
+
+    <p style="background: aqua; display: inline;"> convert block element(p) into inline element using (display: inline)</p>
+    <span style="background: rgb(50, 53, 202); display: block;">convert inline element(span tag) into block element using (display: block)</span>
+
+    <nav>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Service</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+    <header style="background: aqua;">
+        <nav>
+            <ul>
+                <li style="display: inline;"><a href="">Home</a></li>
+                <li style="display: inline;"><a href="">About</a></li>
+                <li style="display: inline;"><a href="">Service</a></li>
+                <li style="display: inline;"><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav style="background: rgb(221, 145, 32);">
+        <ul>
+            <li style="display: inline;"><a href="">Home</a></li>
+            <li style="display: inline;"><a href="">About</a></li>
+            <li style="display: inline;"><a href="">Service</a></li>
+            <li style="display: inline;"><a href="">Contact</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

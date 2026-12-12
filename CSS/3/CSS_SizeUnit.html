@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Size Unit</title>
+    <style>
+        /* The universal selector resets default margin and padding for every element. */
+        /* * {
+            margin: 0;
+            padding: 0;
+        } */
+
+        /* Percentage width makes the box 25% of its containing block. */
+        /* .box{
+            border: 2px solid red;
+            width: 25%;
+        } */
+
+        /* The parent takes 50% of the available body width. */
+        .parent{
+            border: 1px solid black;
+            background-color: beige;
+            width: 50%;
+        }
+
+        /* The child takes 20% of the parent's width because width percentages are relative to the parent. */
+        .child {
+            border: 1px solid green;
+            background-color: aqua;
+            width: 20%;
+        }
+
+        /* vw uses viewport width while vh uses viewport height. */
+        /* .container{
+            border: 1px solid green;
+            background-color: beige;
+            height: 100vh;
+            width: 50vw;
+        } */
+
+        /* Pixels set an exact font size that does not depend on other elements. */
+        /* .box1{
+            border: 1px solid black;
+            font-size: 100px;
+        } */
+
+        /* em is relative to the font size of the element or its parent, depending on the property. */
+        /* .container{
+            font-size: 10px;
+        }
+        .box{
+            font-size: 10em;
+        } */
+
+        /* rem is relative to the root element's font size. */
+        /* .firstPara{
+            border: 1px solid black;
+            font-size: 5rem;
+        } */
+    </style>
+</head>
+<body>
+    <!-- A simple div demonstrates a percentage-based box width. -->
+    <!-- <div class="box">
+        Welcome to CodeHelp
+    </div> -->
+
+    <!-- The child div is nested inside the parent div. -->
+    <div class="parent">
+        <div class="child">
+            CHILD
+        </div>
+    </div>
+
+    <!-- This container demonstrates viewport size units. -->
+    <!-- <div class="container">
+        Welcome to CodeHelp
+    </div> -->
+
+    <!-- This box demonstrates a fixed pixel font size. -->
+    <!-- <div class="box1">
+        Love Babbar
+    </div> -->
+
+    <!-- This paragraph demonstrates the rem unit. -->
+    <!-- <p class="firstPara">
+        Hello Jee
+    </p> -->
+
+    <!-- This nested structure demonstrates em font-size inheritance. -->
+    <!-- <div class="container">
+        <div class="box">
+            Welcome to Codehelp
+        </div>
+    </div> -->
+
+</body>
+</html>
